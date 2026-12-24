@@ -1,3 +1,169 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Lelelilo Sling</title>
-<style>html,body{height:100%;margin:0}body{display:grid;place-content:center;gap:12px;text-align:center;background:#14110e;color:#efe6d6;font:18px system-ui,sans-serif}p{margin:0;opacity:.7}</style></head>
-<body><h1>Lelelilo Sling</h1><p>Somebody has to knock them down.</p><p>Still being sewn. Coming soon.</p></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#f4eee0">
+<meta name="description" content="Lelelilo Sling: Somebody has to knock them down.">
+<meta name="author" content="lelelilo.com">
+<title>Lelelilo Sling</title>
+<meta property="og:title" content="Lelelilo Sling">
+<meta property="og:description" content="Somebody has to knock them down.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="game-orientation" content="portrait">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sling">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+  @font-face { font-family: Big; src: url(data:font/woff2;base64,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) format('woff2'); }
+  @font-face { font-family: Small; src: url(data:font/woff2;base64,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) format('woff2'); }
+  :root { --paper: #f4eee0; --graphite: #1d2b4a; --faint: #5d6478; --red: #c8482b; --coral: #ee6a4a; }
+  html, body { margin: 0; height: 100%; background: var(--paper); color: var(--graphite); overflow: hidden; overscroll-behavior: none; }
+  body { font: 500 16px Small, ui-rounded, 'Segoe UI', system-ui, sans-serif; -webkit-tap-highlight-color: transparent; -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+  canvas#lelelilo { position: fixed; inset: 0; width: 100vw; height: 100dvh; display: block; touch-action: none; outline: none; }
+  #safe { position: fixed; visibility: hidden; pointer-events: none; inset: 0; padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+  .screen { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; box-sizing: border-box;
+    padding: max(24px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right)) max(24px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left));
+    background: var(--paper); text-align: center; transition: opacity .5s ease; z-index: 2; }
+  .screen.gone { opacity: 0; pointer-events: none; visibility: hidden; transition: opacity .5s ease, visibility 0s .5s; }
+  .screen.hidden { display: none; }
+  #loading { pointer-events: none; }
+  #loading:not(.gone) .studio { pointer-events: auto; }
+  .sling { width: min(230px, 54vw, 40vh); height: auto; overflow: visible; }
+  .name { margin: 0; color: var(--graphite); font: 400 15px Small, serif; letter-spacing: .34em; text-indent: .34em; }
+  .name b { display: block; font: 400 clamp(56px, 19vw, 84px)/1.02 Big, serif; letter-spacing: -.01em; text-indent: 0; }
+  h1 { margin: 0; font-size: clamp(22px, 5vw, 30px); font-weight: 700; letter-spacing: .02em; }
+  p { margin: 0; max-width: 32em; line-height: 1.5; color: var(--faint); user-select: text; -webkit-user-select: text; }
+  .status { font-size: 15px; color: var(--faint); }
+  .browsers { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; max-width: 30em; }
+  .browsers a { color: #fff; background: var(--coral); text-decoration: none; padding: 15px 20px; border-radius: 999px; }
+  .err { font: 500 13px ui-monospace, monospace; color: var(--red); white-space: pre-wrap; max-width: min(90vw, 900px); max-height: 40vh; overflow: auto; text-align: left; padding: 12px 14px; border: 1.5px dashed var(--red); user-select: text; -webkit-user-select: text; }
+  .help { max-width: 32em; text-align: left; padding: 12px 16px; border: 1.5px dashed var(--faint); font-size: 14px; line-height: 1.5; }
+  .help.hidden { display: none; }
+  .help ol { margin: 6px 0 0; padding-left: 20px; }
+  code { font: 600 13px ui-monospace, monospace; }
+  #fullscreen-note { position: fixed; left: 50%; bottom: max(20px, env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 3; padding: 12px 18px;
+    border-radius: 999px; background: rgb(0 0 0 / .72); color: #fff; font-size: 14px; white-space: nowrap; }
+  .studio { position: absolute; bottom: max(14px, env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%); padding: 14px 16px;
+    font-size: 13px; font-weight: 700; letter-spacing: .08em; color: var(--graphite); text-decoration: none; }
+  .studio span { color: var(--red); }
+  .studio:hover { text-decoration: underline; }
+  @media (prefers-reduced-motion: reduce) { .screen, .screen.gone { transition: none; } }
+  @media (max-height: 500px) { #loading { flex-direction: row; gap: 48px; } #loading .status { position: absolute; bottom: 20px; left: 24px; } }
+</style>
+</head>
+<body>
+<div id="safe"></div>
+<canvas id="lelelilo" tabindex="0" aria-label="Lelelilo Sling"></canvas>
+<div class="screen" id="loading" role="status" aria-live="polite">
+  <h1 class="name">LELELILO<b>Sling</b></h1>
+  <svg class="sling" viewBox="0 0 200 250" aria-hidden="true">
+    <path id="far" fill="none" stroke="#c98438" stroke-width="7" stroke-linecap="round"/>
+    <g fill="none" stroke="#9a8468" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke-width="15" d="M100 243V178Q100 160 78 142Q44 112 40 38"/>
+      <path stroke-width="13" d="M100 178Q100 160 122 142Q156 112 160 38"/>
+      <path stroke="#7a4b30" stroke-width="4" d="M32 50l16-2M32.5 57l16-2M152 48l16 2M151.5 55l16 2"/>
+    </g>
+    <g id="pillow"><image href="favicon.svg" x="54" y="0" width="92" height="92"/></g>
+    <path id="near" fill="none" stroke="#e09a48" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <div class="status" id="status">Loading</div>
+  <a class="studio" href="https://lelelilo.com/?ref=lelelilo-sling" target="_blank" rel="noopener">lelelilo<span>.com</span></a>
+</div>
+<div class="screen hidden" id="unsupported">
+  <h1>This browser can't open the game</h1>
+  <p>Lelelilo Sling needs <b>WebGPU</b>, which this browser doesn't offer yet. It works in these:</p>
+  <div class="browsers">
+    <a href="https://www.google.com/chrome/" rel="noopener">Chrome · desktop &amp; Android</a>
+    <a href="https://www.microsoft.com/edge" rel="noopener">Edge</a>
+    <a href="https://www.apple.com/safari/" rel="noopener">Safari 26+ · Mac, iPhone, iPad</a>
+  </div>
+  <div class="help hidden" id="linux-help"></div>
+  <p id="why" style="font-size:13px"></p>
+  <a class="studio" href="https://lelelilo.com/?ref=lelelilo-sling" target="_blank" rel="noopener">lelelilo<span>.com</span></a>
+</div>
+<div class="screen hidden" id="failed">
+  <h1>The game could not start</h1>
+  <p>Something went wrong while starting the game. Starting it again usually helps.</p>
+  <div class="browsers"><a href="." id="again">Try again</a></div>
+  <div class="err" id="errtext"></div>
+  <a class="studio" href="https://lelelilo.com/?ref=lelelilo-sling" target="_blank" rel="noopener">lelelilo<span>.com</span></a>
+</div>
+<script type="module" src="mobile.js?v=7028559"></script>
+<script type="module">
+  const BUILD = '7028559';
+  window.__lelelilo_build = BUILD;
+  const $ = id => document.getElementById(id);
+  const measure = () => { const c = getComputedStyle($('safe')); window.__lelelilo_safe = [c.paddingTop, c.paddingRight, c.paddingBottom, c.paddingLeft].map(v => parseFloat(v) || 0); };
+  measure();
+  for (const e of ['resize', 'orientationchange', 'fullscreenchange']) addEventListener(e, () => { measure(); setTimeout(measure, 400); });
+  const show = id => { for (const s of ['loading', 'unsupported', 'failed']) $(s).classList.toggle('hidden', s !== id); };
+  let want = 0, pulled = 0, loose = 0, last = 0;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const draw = now => {
+    const dt = Math.min(0.05, (now - last) / 1000); last = now;
+    pulled += (want - pulled) * (1 - Math.exp(-dt * 7));
+    let y = 42 + 78 * pulled, band = y + 74, squeeze = 1 - 0.10 * pulled;
+    if (loose) {
+      const t = (now - loose) / 1000;
+      band = 116 + 60 * Math.exp(-t * 9) * Math.cos(t * 46); y -= 1500 * t; squeeze = 0.86;
+    }
+    $('pillow').setAttribute('transform', `translate(${100 * (1 - squeeze)} ${y}) scale(${squeeze} ${2 - squeeze})`);
+    $('far').setAttribute('d', `M44 42L60 ${band}M156 42L140 ${band}`);
+    $('near').setAttribute('d', `M60 ${band}Q100 ${band + 13} 140 ${band}`);
+    if (!loose || now - loose < 900) requestAnimationFrame(draw);
+  };
+  requestAnimationFrame(draw);
+  const setProgress = k => { want = Math.max(want, Math.min(1, k)); };
+  const fail = e => { console.error(e); $('errtext').textContent = String(e && e.message || e); show('failed'); };
+  $('again').addEventListener('click', e => { e.preventDefault(); location.reload(); });
+  const LINUX = /Linux/.test(navigator.userAgent) && !/Android/.test(navigator.userAgent);
+  const linuxHelp = () => `<b>On Linux</b>, WebGPU is still switched off by default. In Chrome, Chromium, Brave or Edge:
+    <ol><li>Open <code>chrome://flags</code> and set <b>Unsafe WebGPU Support</b> to Enabled,</li>
+    <li><b>Vulkan</b> to Enabled,</li><li><b>Preferred Ozone platform</b> to X11,</li><li>then relaunch the browser.</li></ol>`;
+  async function hasWebGPU() {
+    if (!navigator.gpu) return 'This browser has no WebGPU.';
+    try { const a = await navigator.gpu.requestAdapter(); return a ? null : 'WebGPU is present but found no usable graphics adapter.'; }
+    catch (e) { return 'WebGPU could not start: ' + e.message; }
+  }
+  async function fetchWasm(url) {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error(`Could not download the game (${res.status})`);
+    const total = +res.headers.get('content-length') || 0, reader = res.body.getReader(), parts = [];
+    let got = 0;
+    for (;;) {
+      const { done, value } = await reader.read(); if (done) break;
+      parts.push(value); got += value.length;
+      setProgress(total ? got / total * 0.9 : Math.min(0.9, got / 2e6));
+    }
+    return new Response(new Blob(parts), { headers: { 'Content-Type': 'application/wasm' } });
+  }
+  (async () => {
+    const why = await hasWebGPU();
+    if (why) {
+      $('why').textContent = why;
+      if (LINUX) { $('linux-help').innerHTML = linuxHelp(); $('linux-help').classList.remove('hidden'); }
+      show('unsupported'); return;
+    }
+    try {
+      addEventListener('lelelilo-error', e => fail(e.detail));
+      addEventListener('lelelilo-ready', () => {
+        setProgress(1); $('status').textContent = '';
+        if (!still) loose = performance.now();
+        setTimeout(() => $('loading').classList.add('gone'), still ? 0 : 160);
+        $('lelelilo').focus();
+      }, { once: true });
+      const [{ default: init }, wasm] = await Promise.all([import(`./pkg/sling.js?v=${BUILD}`), fetchWasm(`./pkg/sling_bg.wasm?v=${BUILD}`)]);
+      $('status').textContent = 'Starting';
+      await init({ module_or_path: wasm });
+    } catch (e) { fail(e); }
+  })();
+</script>
+</body>
+</html>
